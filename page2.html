@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Almost There!</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #ffb3c1, #ffccd5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        h1 {
+            font-size: 48px;
+            opacity: 0;
+            animation: fadeIn 1.5s forwards;
+        }
+        p {
+            font-size: 24px;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+            animation-delay: 1s;
+        }
+        button {
+            margin-top: 30px;
+            padding: 18px 35px;
+            font-size: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+            background-color: #ff6f91;
+            color: white;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+        button:hover {
+            background-color: #ff4d6d;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hey! Almost there!</h1>
+    <p>Click the button to see your final surprise 🌸</p>
+    <button onclick="goNext()">Show Surprise</button>
+
+    <script>
+        function goNext() {
+            window.location.href = "page3.html";
+        }
+    </script>
+</body>
+</html>
